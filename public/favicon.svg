@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="sparkle-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0891B2"/>
+      <stop offset="100%" style="stop-color:#10B981"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30" fill="url(#sparkle-gradient)"/>
+  <path d="M32 12 L34 26 L48 28 L34 30 L32 44 L30 30 L16 28 L30 26 Z" fill="white"/>
+  <circle cx="20" cy="18" r="3" fill="white" opacity="0.8"/>
+  <circle cx="46" cy="42" r="2" fill="white" opacity="0.6"/>
+</svg>
